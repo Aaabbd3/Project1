@@ -1,0 +1,54 @@
+[gd_scene load_steps=3 format=3 uid="uid://dleioyfnmf42u"]
+
+[ext_resource type="PackedScene" uid="uid://ddmxfs3ixke8w" path="res://FireSoilderSmall.tscn" id="1_8eogs"]
+[ext_resource type="PackedScene" uid="uid://3vvw3cqg5qck" path="res://FireSoilderLarge.tscn" id="2_1cwmm"]
+
+[node name="Enemies" type="Node2D"]
+
+[node name="Fire Soilder Small2" parent="." instance=ExtResource("1_8eogs")]
+position = Vector2(11168, -160)
+
+[node name="Fire Soilder Small3" parent="." instance=ExtResource("1_8eogs")]
+position = Vector2(11264, -160)
+
+[node name="Fire Soilder Small4" parent="." instance=ExtResource("1_8eogs")]
+position = Vector2(8321, -160)
+
+[node name="Fire Soilder Small5" parent="." instance=ExtResource("1_8eogs")]
+position = Vector2(8225, -160)
+
+[node name="Fire Soilder Small6" parent="." instance=ExtResource("1_8eogs")]
+position = Vector2(8065, -160)
+
+[node name="Fire Soilder Small7" parent="." instance=ExtResource("1_8eogs")]
+position = Vector2(7424, -160)
+
+[node name="Fire Soilder Small8" parent="." instance=ExtResource("1_8eogs")]
+position = Vector2(7328, -160)
+
+[node name="Fire Soilder Small9" parent="." instance=ExtResource("1_8eogs")]
+position = Vector2(6272, -160)
+
+[node name="Fire Soilder Small11" parent="." instance=ExtResource("1_8eogs")]
+position = Vector2(5280, -672)
+
+[node name="Fire Soilder Small10" parent="." instance=ExtResource("1_8eogs")]
+position = Vector2(6176, -160)
+
+[node name="Fire Soilder Small12" parent="." instance=ExtResource("1_8eogs")]
+position = Vector2(5152, -672)
+
+[node name="Fire Soilder Small13" parent="." instance=ExtResource("1_8eogs")]
+position = Vector2(3392, -160)
+
+[node name="Fire Soilder Small14" parent="." instance=ExtResource("1_8eogs")]
+position = Vector2(3296, -160)
+
+[node name="Fire Soilder Small15" parent="." instance=ExtResource("1_8eogs")]
+position = Vector2(7969, -160)
+
+[node name="Fire Soilder Small16" parent="." instance=ExtResource("1_8eogs")]
+position = Vector2(1440, -160)
+
+[node name="FireSoilderLarge" parent="." instance=ExtResource("2_1cwmm")]
+position = Vector2(6880, -193)

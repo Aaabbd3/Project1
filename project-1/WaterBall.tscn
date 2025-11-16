@@ -1,0 +1,66 @@
+[gd_scene load_steps=9 format=3 uid="uid://sep1dne6vcnn"]
+
+[ext_resource type="Script" uid="uid://v3skbbodah3n" path="res://WaterBall.gd" id="1_exdym"]
+[ext_resource type="Texture2D" uid="uid://c71ya7es7hiwu" path="res://Water Clieve.png" id="2_dgat3"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_um02c"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jbxaf"]
+atlas = ExtResource("2_dgat3")
+region = Rect2(448, 396, 64, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gr2ol"]
+atlas = ExtResource("2_dgat3")
+region = Rect2(512, 396, 64, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sg7jw"]
+atlas = ExtResource("2_dgat3")
+region = Rect2(576, 396, 64, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_d76gj"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"Hit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jbxaf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gr2ol")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sg7jw")
+}],
+"loop": true,
+"name": &"Moving",
+"speed": 7.5
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_exdym"]
+radius = 31.0
+
+[node name="Water Ball" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("1_exdym")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_um02c")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(-1.9073486e-06, 3.8146973e-06)
+scale = Vector2(0.75, 0.75000006)
+sprite_frames = SubResource("SpriteFrames_d76gj")
+animation = &"Moving"
+autoplay = "Moving"
+frame_progress = 0.17433703
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 16
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CircleShape2D_exdym")

@@ -1,0 +1,62 @@
+[gd_scene load_steps=2 format=3 uid="uid://d2qy1evf5e36m"]
+
+[ext_resource type="PackedScene" uid="uid://dugswj87v6lsi" path="res://PowerUP.tscn" id="1_537d7"]
+
+[node name="Coins" type="Node2D"]
+
+[node name="PowerUP" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(10080, 480)
+
+[node name="PowerUP2" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(10016, 480)
+
+[node name="PowerUP3" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(9952, 480)
+
+[node name="PowerUP4" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(9888, 480)
+
+[node name="PowerUP5" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(9824, 480)
+
+[node name="PowerUP6" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(10144, 544)
+
+[node name="PowerUP7" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(10080, 544)
+
+[node name="PowerUP8" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(10016, 544)
+
+[node name="PowerUP9" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(9952, 544)
+
+[node name="PowerUP10" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(9888, 544)
+
+[node name="PowerUP11" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(9824, 544)
+
+[node name="PowerUP12" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(9760, 544)
+
+[node name="PowerUP13" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(10144, 608)
+
+[node name="PowerUP14" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(10080, 608)
+
+[node name="PowerUP15" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(10016, 608)
+
+[node name="PowerUP16" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(9952, 608)
+
+[node name="PowerUP17" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(9888, 608)
+
+[node name="PowerUP18" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(9824, 608)
+
+[node name="PowerUP19" parent="." instance=ExtResource("1_537d7")]
+position = Vector2(9760, 608)
